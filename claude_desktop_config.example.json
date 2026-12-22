@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "support-readonly": {
+      "command": "C:\\chemin\\vers\\mcp-support-server\\.venv\\Scripts\\python.exe",
+      "args": ["-m", "server.server"],
+      "cwd": "C:\\chemin\\vers\\mcp-support-server",
+      "env": {
+        "MCP_ACCESS_TOKEN": "COLLE_ICI_LE_JETON_AFFICHE_PAR_make_token"
+      }
+    }
+  }
+}

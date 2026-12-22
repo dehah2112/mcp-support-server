@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+tokens.json
+data/tickets.db
+.env
+.pytest_cache/
